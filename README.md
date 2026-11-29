@@ -1,6 +1,6 @@
 # 🐔 O Jalinheiro
 
-### Contexto del proyecto
+## Contexto del proyecto
 
 Proyecto desarrollado como parte del curso de formación profesional **IFCD0210 – Desenvolvemento de aplicacións con tecnoloxías web**, realizado en España. Forma parte de mi aprendizaje práctico en desarrollo de aplicaciones web utilizando PHP, SQL y arquitectura MVC.
 
