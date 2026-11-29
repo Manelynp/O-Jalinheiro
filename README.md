@@ -1,5 +1,9 @@
 # 🐔 O Jalinheiro
 
+### Contexto del proyecto
+
+Proyecto desarrollado como parte del curso de formación profesional **IFCD0210 – Desenvolvemento de aplicacións con tecnoloxías web**, realizado en España. Forma parte de mi aprendizaje práctico en desarrollo de aplicaciones web utilizando PHP, SQL y arquitectura MVC.
+
 **O Jalinheiro** is a web application developed to manage and monitor a small poultry farm. The application allows users to manage hens, breeds, egg production, and records of hens that have been removed from the farm.
 
 The project was developed as part of the **IFCD0210 – Web Application Development with Web Technologies** training program, with a focus on **PHP, MySQL, MVC architecture, CRUD operations, and database management**.
